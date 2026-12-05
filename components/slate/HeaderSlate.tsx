@@ -224,6 +224,13 @@ export default function Header() {
             <span className="absolute bottom-2.5 left-0 right-0 w-0 h-[2px] bg-slateText/50 transition-all duration-300 group-hover:w-full"></span>
           </Link> */}
           <Link
+            href="/blog"
+            className="text-slateText text-lg font-medium opacity-80 transition-all duration-300 relative group px-1 py-3"
+          >
+            Blog
+            <span className="absolute bottom-2.5 left-0 right-0 w-0 h-[2px] bg-slateText/50 transition-all duration-300 group-hover:w-full"></span>
+          </Link>
+          <Link
             href="/about"
             className="text-slateText text-lg font-medium opacity-80 transition-all duration-300 relative group px-1 py-3"
           >
@@ -266,6 +273,13 @@ export default function Header() {
               onClick={() => setIsMenuOpen(false)}
             >
               Process
+            </Link>
+            <Link
+              href="/blog"
+              className="font-medium opacity-80 transition-all duration-300 relative group p-1"
+              onClick={() => setIsMenuOpen(false)}
+            >
+              Blog
             </Link>
             <Link
               href="/about"
